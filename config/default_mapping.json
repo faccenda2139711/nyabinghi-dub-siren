@@ -1,0 +1,18 @@
+{
+    "frequency_axis": 0,
+    "lfo_rate_axis": 3,
+    "lfo_depth_axis": 4,
+    "lt_axis": 2,
+    "rt_axis": 5,
+    "press_right_stick_button": 10,
+    "press_left_stick_button": 9,
+    "x_button": 0,
+    "o_button": 1,
+    "triangle_button": 2,
+    "square_button": 3,
+    "start_button": 7,
+    "select_button": 6,
+    "lb_button": 4,
+    "rb_button": 5,
+    "dpad_hat": 0
+}

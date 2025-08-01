@@ -1,0 +1,30 @@
+{
+  "frequency": 440.0,
+  "volume": 0.5,
+  "wave_types": [
+    "sine"
+  ],
+  "pulse_width": 0.5,
+  "effects": {
+    "band_pass": {
+      "enabled": false,
+      "frequency": 1000.0,
+      "q": 1.0
+    },
+    "echo": {
+      "enabled": false,
+      "delay_time": 0.3,
+      "feedback": 0.5
+    },
+    "reverb": {
+      "enabled": false
+    },
+    "lfo": {
+      "enabled": false,
+      "frequency": 1.0,
+      "amount": 0.5
+    }
+  },
+  "fade_in": 0.2,
+  "fade_out": 0.2
+}
